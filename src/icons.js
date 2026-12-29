@@ -1,0 +1,5 @@
+// ===== SMALL THINGS =====
+const cnv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c},h2=(a,b)=>{const v=Math.sin(a*127.1+b*311.7)*43758.5453;return v-Math.floor(v)};
+const IC=s=>`<svg viewBox="0 0 40 40" class="gic">${s.replace(/~/g,'stroke="#17151a" stroke-width="3" stroke-linejoin="round"')}</svg>`;
+const GL={venom:IC('<path d="M20 3C28 15 34 20 34 27A14 12 0 0 1 6 27C6 20 12 15 20 3Z" fill="#5d7a34" ~/><path d="M12 26Q12 32 17 34" stroke="#f5f0e4" stroke-width="3" fill="none"/>'),holy:IC('<path d="M20 3L25 15L37 20L25 25L20 37L15 25L3 20L15 15Z" fill="#d9ab45" ~/>'),shock:IC('<path d="M24 2L8 23H18L14 38L33 15H22Z" fill="#7d8cf0" ~/>'),wind:IC('<path d="M6 14H26Q33 14 32 8M6 21H33M6 28H24Q30 28 29 34" stroke="#d9ab45" stroke-width="4" fill="none"/>')};
+const UI={a:IC('<path d="M34 3L36 5L36 12L19 28L13 22L28 5Z" fill="#ddd2ba" ~/><path d="M8 20L20 32M12 27L4 36" stroke="#b0281d" stroke-width="5"/>'),g:IC('<path d="M20 3L35 8V21Q34 33 20 38Q6 33 5 21V8Z" fill="#2f6fc0" ~/>'),h:IC('<path d="M20 36C2 24 3 6 13 6C17 6 19 9 20 12C21 9 23 6 27 6C37 6 38 24 20 36Z" fill="#b0584a" ~/>')};
